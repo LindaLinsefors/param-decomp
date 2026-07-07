@@ -1,0 +1,98 @@
+[
+  {
+    "cfg": {
+      "n_input_vocab": 10,
+      "d_MLP": 16,
+      "n_output_vocab": 5,
+      "n_facts": 50,
+      "seed": 0,
+      "lr": 0.003,
+      "max_steps": 20000
+    },
+    "n_params": 400,
+    "accuracy": 1.0,
+    "final_loss": 0.008686290122568607,
+    "steps": 801,
+    "wandb_url": "https://wandb.ai/linda-linsefors-n-a/VPD-memorization/runs/bh9i1pin"
+  },
+  {
+    "cfg": {
+      "n_input_vocab": 10,
+      "d_MLP": 32,
+      "n_output_vocab": 5,
+      "n_facts": 50,
+      "seed": 0,
+      "lr": 0.003,
+      "max_steps": 20000
+    },
+    "n_params": 800,
+    "accuracy": 1.0,
+    "final_loss": 0.009337189607322216,
+    "steps": 501,
+    "wandb_url": "https://wandb.ai/linda-linsefors-n-a/VPD-memorization/runs/17kh85q7"
+  },
+  {
+    "cfg": {
+      "n_input_vocab": 10,
+      "d_MLP": 64,
+      "n_output_vocab": 5,
+      "n_facts": 100,
+      "seed": 0,
+      "lr": 0.003,
+      "max_steps": 20000
+    },
+    "n_params": 1600,
+    "accuracy": 1.0,
+    "final_loss": 0.006910379510372877,
+    "steps": 601,
+    "wandb_url": "https://wandb.ai/linda-linsefors-n-a/VPD-memorization/runs/l5o8a0o1"
+  },
+  {
+    "cfg": {
+      "n_input_vocab": 20,
+      "d_MLP": 32,
+      "n_output_vocab": 10,
+      "n_facts": 200,
+      "seed": 0,
+      "lr": 0.003,
+      "max_steps": 20000
+    },
+    "n_params": 1600,
+    "accuracy": 1.0,
+    "final_loss": 0.0084169777110219,
+    "steps": 1001,
+    "wandb_url": "https://wandb.ai/linda-linsefors-n-a/VPD-memorization/runs/4qara8as"
+  },
+  {
+    "cfg": {
+      "n_input_vocab": 20,
+      "d_MLP": 128,
+      "n_output_vocab": 10,
+      "n_facts": 400,
+      "seed": 0,
+      "lr": 0.003,
+      "max_steps": 20000
+    },
+    "n_params": 6400,
+    "accuracy": 1.0,
+    "final_loss": 0.007074618246406317,
+    "steps": 601,
+    "wandb_url": "https://wandb.ai/linda-linsefors-n-a/VPD-memorization/runs/eiqkokva"
+  },
+  {
+    "cfg": {
+      "n_input_vocab": 30,
+      "d_MLP": 64,
+      "n_output_vocab": 10,
+      "n_facts": 500,
+      "seed": 0,
+      "lr": 0.003,
+      "max_steps": 20000
+    },
+    "n_params": 4480,
+    "accuracy": 1.0,
+    "final_loss": 0.009860275313258171,
+    "steps": 801,
+    "wandb_url": "https://wandb.ai/linda-linsefors-n-a/VPD-memorization/runs/hupo6wr4"
+  }
+]
