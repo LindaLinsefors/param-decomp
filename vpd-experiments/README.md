@@ -13,19 +13,10 @@ Experiments running VPD (param-decomp) on trained `SimpleModel` memorizers, on M
 - `decomposition/` — VPD decomposition results, one folder per run
   (named `V{vocab}_d{dim}_O{outputs}_F{facts}_s{seed}` plus variant suffixes).
 
-## Layout note
+## Running
 
-These scripts were written to live in a folder that *contains* a clone of
-param-decomp as a subfolder, e.g.:
-
-```
-VPD/
-├── decompose.py, train.py, ...   (the files in this folder)
-├── decomposition/
-├── checkpoints/
-└── param-decomp/                 (clone of this repo)
-```
-
-They reference it via `Path(__file__).parent / "param-decomp"`. To rerun them
-from a checkout of this repo, either recreate that layout or adjust the `REPO`
-path at the top of the `decompose*.py` scripts.
+The scripts locate the param-decomp library via the repo this folder lives in
+(`Path(__file__).parent.parent`), so a plain clone of this branch works as-is.
+The heavy scripts run on [Modal](https://modal.com) (`modal run decompose.py`
+etc.) and log to wandb; the `visualize*.py` scripts run locally on the results
+in `decomposition/`.

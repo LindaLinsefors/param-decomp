@@ -15,7 +15,7 @@ import modal
 
 app = modal.App("vpd-memorization-concat-handinit")
 
-REPO = Path(__file__).parent / "param-decomp"
+REPO = Path(__file__).parent.parent  # the param-decomp repo this folder lives in
 
 image = (
     modal.Image.debian_slim(python_version="3.13")
